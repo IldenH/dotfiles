@@ -16,6 +16,7 @@
     ./networking.nix
     ./nix.nix
     ./graphics.nix
+    ./optimise.nix
     ./school.nix
     ./syncthing.nix
     ./user.nix
