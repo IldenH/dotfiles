@@ -18,8 +18,8 @@ in {
     }
     {
       timeout = 330;
-      on-timeout = mkTimeout "hyprctl dispatch dpms off";
-      on-resume = "hyprctl dispatch dpms on";
+      on-timeout = mkTimeout ''hyprctl dispatch 'hl.dsp.dpms({action="disable"})' '';
+      on-resume = ''hyprctl dispatch 'hl.dsp.dpms({action="enable"})' '';
     }
   ];
 }

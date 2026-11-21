@@ -25,7 +25,7 @@
       # lua
       ''
         local browser    = "firefox"
-        local calculator = "bash -c 'pgrep qalculate-gtk && hyprctl dispatch togglespecialworkspace calculator || qalculate-gtk &'"
+        local calculator = [[bash -c 'pgrep qalculate-gtk && hyprctl dispatch "hl.dsp.workspace.toggle_special(\"calculator\")" || qalculate-gtk &']]
         local discord    = "vesktop"
         local files      = "nemo"
         local launcher   = "rofi -show drun"
